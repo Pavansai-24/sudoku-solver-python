@@ -1,4 +1,4 @@
-# Sudoku Solver – Python Mini Project
+# Sudoku Solver | Python & Tkinter
 
 A Sudoku Solver application built using Python, Tkinter, and the Backtracking Algorithm.
 
@@ -28,7 +28,11 @@ sudoku-solver-python/
 │
 ├── main.py
 ├── gui.py
-└── README.md
+├── README.md
+├── invalid sudoku.png
+├── sudoku board.png
+├── sudoku game.png
+└── sudoku solver.png
 ```
 
 ## How to Run
@@ -41,18 +45,25 @@ sudoku-solver-python/
 ```bash
 python gui.py
 ```
+
+*Note: Tkinter is included with most standard Python installations.*
+
 ## Application Screenshots
 
 ### 1. Sudoku Game Interface
+
 ![Sudoku Game](sudoku%20game.png)
 
 ### 2. Sudoku Board
+
 ![Sudoku Board](sudoku%20board.png)
 
 ### 3. Sudoku Solver
+
 ![Sudoku Solver](sudoku%20solver.png)
 
 ### 4. Invalid Input Handling
+
 ![Invalid Sudoku Input](invalid%20sudoku.png)
 
 ## Algorithm
@@ -67,6 +78,6 @@ The project uses the Backtracking Algorithm:
 
 ## Author
 
-Pavan Sai Kolnati
+**Pavan Sai Kolnati**
 
 GitHub: https://github.com/Pavansai-24
