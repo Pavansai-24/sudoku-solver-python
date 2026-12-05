@@ -41,6 +41,19 @@ sudoku-solver-python/
 ```bash
 python gui.py
 ```
+## Application Screenshots
+
+### 1. Sudoku Game Interface
+![Sudoku Game](sudoku%20game.png)
+
+### 2. Sudoku Board
+![Sudoku Board](sudoku%20board.png)
+
+### 3. Sudoku Solver
+![Sudoku Solver](sudoku%20solver.png)
+
+### 4. Invalid Input Handling
+![Invalid Sudoku Input](invalid%20sudoku.png)
 
 ## Algorithm
 
